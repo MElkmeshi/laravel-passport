@@ -1,0 +1,10 @@
+{
+  "ports": "laravel/passport",
+  "parity": "partial",
+  "missing": [
+    "Custom models (useClientModel(), useTokenModel() and others)",
+    "Custom access token entity and response type",
+    "Integer client IDs (Passport::$clientUuids = false)",
+    "Cookie serialization settings"
+  ]
+}
